@@ -47,6 +47,7 @@ const jobs = {
       ["docs/office-2d.png", "office-2d.png"],
       ["screenshots/03-coding.png", "coding.png"],
       ["screenshots/10-2d-follow.png", "2d-follow.png"],
+      ["docs/sessions.png", "sessions.png"],
     ];
     for (const [from, to] of files) await copyFile(path.join(src, from), out("agent-office-3d", to));
   },

@@ -4,7 +4,7 @@ Danh mục tất cả project của tôi ([LeBao2808](https://github.com/LeBao28
 
 | Project | Loại | Mô tả | Dùng online |
 |---|---|---|---|
-| [Agent Office 3D](https://github.com/LeBao2808/agent-office-3d) | Tool | Xem Claude Code làm việc trực tiếp trong văn phòng 3D | — |
+| [Agent Office 3D](https://github.com/LeBao2808/agent-office-3d) | Tool | Xem Claude Code làm việc trong văn phòng 3D; các phiên giao việc cho nhau | — |
 | [Claude Pixel BG](https://github.com/LeBao2808/claude-pixel-bg) | Extension | Hình nền pixel-art động cho claude.ai và VS Code | — |
 | [Aurora Riverside Hotel](https://github.com/LeBao2808/aurora-hotel) | App | Website khách sạn, kiến trúc microservice | [aurora-hotel-red.vercel.app](https://aurora-hotel-red.vercel.app) |
 | [TOEIC Speaking Coach](https://github.com/LeBao2808/learning-english) | App | Luyện nói/viết TOEIC với AI Gemini | [learning-english-xi.vercel.app](https://learning-english-xi.vercel.app) |
